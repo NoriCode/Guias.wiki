@@ -7,7 +7,7 @@
 Un bloque se compone de selectores y reglas **(todo en minúsculas)**
 ![sintaxis](http://i.imgur.com/MifAbif.png)
 
-## Bloques
+## Orden de Bloques
 
 ```css
 /* Declarar @imports */
@@ -66,3 +66,8 @@ Al declarar un bloque se debe seguir un orden dividido en:
   animation: jump 5s infinite linear
 }
 ```
+## Nombres
+* Los nombres de Ids y Clases deben estar en minúsculas
+
+## Media queries
+Ordenados de mayor a menor resolusion y solo con la propiedad *"max-width"*
