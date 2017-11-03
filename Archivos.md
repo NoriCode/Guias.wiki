@@ -1,4 +1,4 @@
-# File Naming Conventions
+# Reglas para los Nombres de archivos y directorios
 For your files to traverse the network successfully, you must name them in accordance with established file naming conventions :
 
 Avoid character spaces in filenames. Although this is perfectly acceptable for local files on a Macintosh or Windows machine, character spaces are not recognized by other systems. It is common to use an underscore or hyphen character to visually separate words within filenames, such as andre_bio.html or andre-bio.html. Hyphens are sometimes preferred because they tend to better enable search engines to index the individual words in a filename.
